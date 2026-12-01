@@ -1,6 +1,10 @@
 The reference I used to create my code:https://github.com/ojw5014/OpenJigWare
 
 # Genibo_control_panel
+
+You need to buy a Wi-Fi module for Pc and for Genibo (For Genibo it should be small and fit inside the case). Suitable chipsets:RT3070, rt2870, rt73 
+
+
 Manager for Genibo
 Here is a quick guide on how to set up a Wi-Fi Access Point for Genibo on Linux:
 
@@ -51,3 +55,45 @@ Run:
 ~/start-genibo.sh
 
 (To hand the Wi-Fi adapter back to NetworkManager when you're done: sudo nmcli dev set wlx1c7ee5cc3458 managed yes.)
+
+# Configuring the Wlan File
+
+Insert the Genibo sd card into your computer, locate the wlan folder, and then edit the config to match the following values:
+
+# Network On/Off
+#WLAN_ON=YES
+WLAN_ON=YES
+
+# Access Identification
+AUTH_ID=GENIBO
+AUTH_PASSWORD=NONE
+
+# DHCP mode=YES, static ip mode=NO 
+#DHCP_ON=YES
+DHCP_ON=NO
+
+# Ad-Hoc mode:YES, Infrastructure network mode:NO
+#AD_HOC=YES
+AD_HOC=NO
+
+# AP informations
+AP_ESSID=dasa_genibo
+AP_KEY=1234567890
+
+# AUTH_MODE=OPEN/SHARED/WPAPSK/WPA2PSK
+AUTH_MODE=OPEN
+
+# ENC_TYPE=NONE/WEP/TKIP/AES
+ENC_TYPE=WEP
+
+#WPAPSK_PW=string
+
+# Board informations
+#
+BD_IP=192.168.1.5
+BD_GW=192.168.1.1
+NET_MASK=255.255.255.0
+#TEST_IP=192.168.10.1
+
+# WLAN Driver information
+DRIVER=RT2870STA/RT2870STA.dat
