@@ -61,7 +61,6 @@ Run:
 Insert the Genibo sd card into your computer, locate the wlan folder, and then edit the config to match the following values:
 
 # Network On/Off
-#WLAN_ON=YES
 WLAN_ON=YES
 
 # Access Identification
