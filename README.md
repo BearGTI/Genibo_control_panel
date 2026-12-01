@@ -60,39 +60,39 @@ Run:
 
 Insert the Genibo sd card into your computer, locate the wlan folder, and then edit the config to match the following values:
 
-# Network On/Off
+#Network On/Off
 WLAN_ON=YES
 
-# Access Identification
+#Access Identification
 AUTH_ID=GENIBO
 AUTH_PASSWORD=NONE
 
-# DHCP mode=YES, static ip mode=NO 
+#DHCP mode=YES, static ip mode=NO 
 #DHCP_ON=YES
 DHCP_ON=NO
 
-# Ad-Hoc mode:YES, Infrastructure network mode:NO
+#Ad-Hoc mode:YES, Infrastructure network mode:NO
 #AD_HOC=YES
 AD_HOC=NO
 
-# AP informations
+#AP informations
 AP_ESSID=dasa_genibo
 AP_KEY=1234567890
 
-# AUTH_MODE=OPEN/SHARED/WPAPSK/WPA2PSK
+#AUTH_MODE=OPEN/SHARED/WPAPSK/WPA2PSK
 AUTH_MODE=OPEN
 
-# ENC_TYPE=NONE/WEP/TKIP/AES
+#ENC_TYPE=NONE/WEP/TKIP/AES
 ENC_TYPE=WEP
 
 #WPAPSK_PW=string
 
-# Board informations
-#
+#Board informations
+
 BD_IP=192.168.1.5
 BD_GW=192.168.1.1
 NET_MASK=255.255.255.0
 #TEST_IP=192.168.10.1
 
-# WLAN Driver information
+#WLAN Driver information
 DRIVER=RT2870STA/RT2870STA.dat
