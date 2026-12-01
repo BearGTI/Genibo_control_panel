@@ -1,3 +1,5 @@
+The reference I used to create my code:https://github.com/ojw5014/OpenJigWare
+
 # Genibo_control_panel
 Manager for Genibo
 Here is a quick guide on how to set up a Wi-Fi Access Point for Genibo on Linux:
