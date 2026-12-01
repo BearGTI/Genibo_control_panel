@@ -1,3 +1,4 @@
+<img width="1220" height="1304" alt="1000202613" src="https://github.com/user-attachments/assets/5eae50b9-ba68-4a1e-b781-7a3ef67878cd" />
 The reference I used to create my code:https://github.com/ojw5014/OpenJigWare
 
 # Genibo_control_panel
