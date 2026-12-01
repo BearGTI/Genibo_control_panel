@@ -97,3 +97,6 @@ NET_MASK=255.255.255.0
 
 #WLAN Driver information
 DRIVER=RT2870STA/RT2870STA.dat
+
+# Activating actions
+The act. files are located in the action folder on the SD card. Be careful with their launch, the author of the repository is not responsible.
